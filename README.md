@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 867
+Total de questoes resolvidas: 868
 
 ### Easy
 
@@ -1161,6 +1161,11 @@ Total de questoes resolvidas: 867
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#1016 Subarray Sums Divisible by K](https://leetcode.com/problems/subarray-sums-divisible-by-k/)
+  - Question ID: 1016
+  - Arquivo: `problems/medium/974_subarray-sums-divisible-by-k.py`
+  - Resolvido em: 18:01 - 28/11/26
 
 - [#951 Partition Array into Disjoint Intervals](https://leetcode.com/problems/partition-array-into-disjoint-intervals/)
   - Question ID: 951
