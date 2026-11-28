@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 868
+Total de questoes resolvidas: 869
 
 ### Easy
 
@@ -1161,6 +1161,11 @@ Total de questoes resolvidas: 868
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#1359 Circular Permutation in Binary Representation](https://leetcode.com/problems/circular-permutation-in-binary-representation/)
+  - Question ID: 1359
+  - Arquivo: `problems/medium/1238_circular-permutation-in-binary-representation.py`
+  - Resolvido em: 23:01 - 28/11/26
 
 - [#1016 Subarray Sums Divisible by K](https://leetcode.com/problems/subarray-sums-divisible-by-k/)
   - Question ID: 1016
