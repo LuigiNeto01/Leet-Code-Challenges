@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 872
+Total de questoes resolvidas: 873
 
 ### Easy
 
@@ -1166,6 +1166,11 @@ Total de questoes resolvidas: 872
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#864 Image Overlap](https://leetcode.com/problems/image-overlap/)
+  - Question ID: 864
+  - Arquivo: `problems/medium/835_image-overlap.py`
+  - Resolvido em: 19:00 - 29/11/26
 
 - [#1281 Can Make Palindrome from Substring](https://leetcode.com/problems/can-make-palindrome-from-substring/)
   - Question ID: 1281
