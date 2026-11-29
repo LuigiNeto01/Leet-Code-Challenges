@@ -61,9 +61,14 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 869
+Total de questoes resolvidas: 870
 
 ### Easy
+
+- [#1319 Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences/)
+  - Question ID: 1319
+  - Arquivo: `problems/easy/1207_unique-number-of-occurrences.py`
+  - Resolvido em: 07:31 - 29/11/26
 
 - [#1329 Minimum Cost to Move Chips to The Same Position](https://leetcode.com/problems/minimum-cost-to-move-chips-to-the-same-position/)
   - Question ID: 1329
