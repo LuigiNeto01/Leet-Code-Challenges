@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 870
+Total de questoes resolvidas: 871
 
 ### Easy
 
@@ -3573,6 +3573,11 @@ Total de questoes resolvidas: 870
   - Resolvido em: 18:03 - 05/03/26
 
 ### Hard
+
+- [#1322 Minimum Moves to Reach Target with Rotations](https://leetcode.com/problems/minimum-moves-to-reach-target-with-rotations/)
+  - Question ID: 1322
+  - Arquivo: `problems/hard/1210_minimum-moves-to-reach-target-with-rotations.py`
+  - Resolvido em: 12:01 - 29/11/26
 
 - [#1300 Critical Connections in a Network](https://leetcode.com/problems/critical-connections-in-a-network/)
   - Question ID: 1300
