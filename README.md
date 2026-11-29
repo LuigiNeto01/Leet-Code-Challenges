@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 871
+Total de questoes resolvidas: 872
 
 ### Easy
 
@@ -1166,6 +1166,11 @@ Total de questoes resolvidas: 871
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#1281 Can Make Palindrome from Substring](https://leetcode.com/problems/can-make-palindrome-from-substring/)
+  - Question ID: 1281
+  - Arquivo: `problems/medium/1177_can-make-palindrome-from-substring.py`
+  - Resolvido em: 15:00 - 29/11/26
 
 - [#1359 Circular Permutation in Binary Representation](https://leetcode.com/problems/circular-permutation-in-binary-representation/)
   - Question ID: 1359
