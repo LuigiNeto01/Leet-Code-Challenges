@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 873
+Total de questoes resolvidas: 874
 
 ### Easy
 
@@ -3583,6 +3583,11 @@ Total de questoes resolvidas: 873
   - Resolvido em: 18:03 - 05/03/26
 
 ### Hard
+
+- [#892 Shortest Subarray with Sum at Least K](https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/)
+  - Question ID: 892
+  - Arquivo: `problems/hard/862_shortest-subarray-with-sum-at-least-k.py`
+  - Resolvido em: 21:05 - 29/11/26
 
 - [#1322 Minimum Moves to Reach Target with Rotations](https://leetcode.com/problems/minimum-moves-to-reach-target-with-rotations/)
   - Question ID: 1322
