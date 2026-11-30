@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 876
+Total de questoes resolvidas: 877
 
 ### Easy
 
@@ -1166,6 +1166,11 @@ Total de questoes resolvidas: 876
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#1362 Airplane Seat Assignment Probability](https://leetcode.com/problems/airplane-seat-assignment-probability/)
+  - Question ID: 1362
+  - Arquivo: `problems/medium/1227_airplane-seat-assignment-probability.py`
+  - Resolvido em: 14:04 - 30/11/26
 
 - [#1351 Replace the Substring for Balanced String](https://leetcode.com/problems/replace-the-substring-for-balanced-string/)
   - Question ID: 1351
