@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 875
+Total de questoes resolvidas: 876
 
 ### Easy
 
@@ -1166,6 +1166,11 @@ Total de questoes resolvidas: 875
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#1351 Replace the Substring for Balanced String](https://leetcode.com/problems/replace-the-substring-for-balanced-string/)
+  - Question ID: 1351
+  - Arquivo: `problems/medium/1234_replace-the-substring-for-balanced-string.py`
+  - Resolvido em: 10:00 - 30/11/26
 
 - [#1369 Minimum Swaps to Make Strings Equal](https://leetcode.com/problems/minimum-swaps-to-make-strings-equal/)
   - Question ID: 1369
