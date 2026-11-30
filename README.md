@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 874
+Total de questoes resolvidas: 875
 
 ### Easy
 
@@ -1166,6 +1166,11 @@ Total de questoes resolvidas: 874
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#1369 Minimum Swaps to Make Strings Equal](https://leetcode.com/problems/minimum-swaps-to-make-strings-equal/)
+  - Question ID: 1369
+  - Arquivo: `problems/medium/1247_minimum-swaps-to-make-strings-equal.py`
+  - Resolvido em: 06:01 - 30/11/26
 
 - [#864 Image Overlap](https://leetcode.com/problems/image-overlap/)
   - Question ID: 864
