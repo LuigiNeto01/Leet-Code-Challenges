@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 877
+Total de questoes resolvidas: 878
 
 ### Easy
 
@@ -1166,6 +1166,11 @@ Total de questoes resolvidas: 877
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#1261 Swap For Longest Repeated Character Substring](https://leetcode.com/problems/swap-for-longest-repeated-character-substring/)
+  - Question ID: 1261
+  - Arquivo: `problems/medium/1156_swap-for-longest-repeated-character-substring.py`
+  - Resolvido em: 17:15 - 30/11/26
 
 - [#1362 Airplane Seat Assignment Probability](https://leetcode.com/problems/airplane-seat-assignment-probability/)
   - Question ID: 1362
