@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 878
+Total de questoes resolvidas: 879
 
 ### Easy
 
@@ -1166,6 +1166,11 @@ Total de questoes resolvidas: 878
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#1307 Ugly Number III](https://leetcode.com/problems/ugly-number-iii/)
+  - Question ID: 1307
+  - Arquivo: `problems/medium/1201_ugly-number-iii.py`
+  - Resolvido em: 22:31 - 30/11/26
 
 - [#1261 Swap For Longest Repeated Character Substring](https://leetcode.com/problems/swap-for-longest-repeated-character-substring/)
   - Question ID: 1261
