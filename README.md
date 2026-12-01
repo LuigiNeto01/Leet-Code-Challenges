@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 881
+Total de questoes resolvidas: 882
 
 ### Easy
 
@@ -1166,6 +1166,11 @@ Total de questoes resolvidas: 881
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#1216 Print Zero Even Odd](https://leetcode.com/problems/print-zero-even-odd/)
+  - Question ID: 1216
+  - Arquivo: `problems/medium/1116_print-zero-even-odd.py`
+  - Resolvido em: 14:02 - 01/12/26
 
 - [#1308 Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/)
   - Question ID: 1308
