@@ -61,9 +61,14 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 883
+Total de questoes resolvidas: 884
 
 ### Easy
+
+- [#1306 Minimum Absolute Difference](https://leetcode.com/problems/minimum-absolute-difference/)
+  - Question ID: 1306
+  - Arquivo: `problems/easy/1200_minimum-absolute-difference.py`
+  - Resolvido em: 20:07 - 01/12/26
 
 - [#1319 Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences/)
   - Question ID: 1319
