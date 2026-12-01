@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 882
+Total de questoes resolvidas: 883
 
 ### Easy
 
@@ -1166,6 +1166,11 @@ Total de questoes resolvidas: 882
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#1272 Invalid Transactions](https://leetcode.com/problems/invalid-transactions/)
+  - Question ID: 1272
+  - Arquivo: `problems/medium/1169_invalid-transactions.py`
+  - Resolvido em: 17:00 - 01/12/26
 
 - [#1216 Print Zero Even Odd](https://leetcode.com/problems/print-zero-even-odd/)
   - Question ID: 1216
