@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 880
+Total de questoes resolvidas: 881
 
 ### Easy
 
@@ -3613,6 +3613,11 @@ Total de questoes resolvidas: 880
   - Resolvido em: 18:03 - 05/03/26
 
 ### Hard
+
+- [#1282 Number of Valid Words for Each Puzzle](https://leetcode.com/problems/number-of-valid-words-for-each-puzzle/)
+  - Question ID: 1282
+  - Arquivo: `problems/hard/1178_number-of-valid-words-for-each-puzzle.py`
+  - Resolvido em: 12:00 - 01/12/26
 
 - [#892 Shortest Subarray with Sum at Least K](https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/)
   - Question ID: 892
