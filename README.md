@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 879
+Total de questoes resolvidas: 880
 
 ### Easy
 
@@ -1166,6 +1166,11 @@ Total de questoes resolvidas: 879
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#1308 Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/)
+  - Question ID: 1308
+  - Arquivo: `problems/medium/1202_smallest-string-with-swaps.py`
+  - Resolvido em: 09:08 - 01/12/26
 
 - [#1307 Ugly Number III](https://leetcode.com/problems/ugly-number-iii/)
   - Question ID: 1307
