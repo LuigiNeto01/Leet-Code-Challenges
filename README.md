@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 887
+Total de questoes resolvidas: 888
 
 ### Easy
 
@@ -3638,6 +3638,11 @@ Total de questoes resolvidas: 887
   - Resolvido em: 18:03 - 05/03/26
 
 ### Hard
+
+- [#1372 Check If It Is a Good Array](https://leetcode.com/problems/check-if-it-is-a-good-array/)
+  - Question ID: 1372
+  - Arquivo: `problems/hard/1250_check-if-it-is-a-good-array.py`
+  - Resolvido em: 13:21 - 02/12/26
 
 - [#1042 Minimum Cost to Merge Stones](https://leetcode.com/problems/minimum-cost-to-merge-stones/)
   - Question ID: 1042
