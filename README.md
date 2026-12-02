@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 884
+Total de questoes resolvidas: 885
 
 ### Easy
 
@@ -1171,6 +1171,11 @@ Total de questoes resolvidas: 884
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#810 Valid Tic-Tac-Toe State](https://leetcode.com/problems/valid-tic-tac-toe-state/)
+  - Question ID: 810
+  - Arquivo: `problems/medium/794_valid-tic-tac-toe-state.py`
+  - Resolvido em: 00:01 - 02/12/26
 
 - [#1272 Invalid Transactions](https://leetcode.com/problems/invalid-transactions/)
   - Question ID: 1272
