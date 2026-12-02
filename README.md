@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 886
+Total de questoes resolvidas: 887
 
 ### Easy
 
@@ -3638,6 +3638,11 @@ Total de questoes resolvidas: 886
   - Resolvido em: 18:03 - 05/03/26
 
 ### Hard
+
+- [#1042 Minimum Cost to Merge Stones](https://leetcode.com/problems/minimum-cost-to-merge-stones/)
+  - Question ID: 1042
+  - Arquivo: `problems/hard/1000_minimum-cost-to-merge-stones.py`
+  - Resolvido em: 10:00 - 02/12/26
 
 - [#1282 Number of Valid Words for Each Puzzle](https://leetcode.com/problems/number-of-valid-words-for-each-puzzle/)
   - Question ID: 1282
