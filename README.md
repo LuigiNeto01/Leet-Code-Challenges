@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 888
+Total de questoes resolvidas: 889
 
 ### Easy
 
@@ -1171,6 +1171,11 @@ Total de questoes resolvidas: 888
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#1238 Alphabet Board Path](https://leetcode.com/problems/alphabet-board-path/)
+  - Question ID: 1238
+  - Arquivo: `problems/medium/1138_alphabet-board-path.py`
+  - Resolvido em: 16:01 - 02/12/26
 
 - [#1358 Find Positive Integer Solution for a Given Equation](https://leetcode.com/problems/find-positive-integer-solution-for-a-given-equation/)
   - Question ID: 1358
