@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 889
+Total de questoes resolvidas: 890
 
 ### Easy
 
@@ -1171,6 +1171,11 @@ Total de questoes resolvidas: 889
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#1183 Statistics from a Large Sample](https://leetcode.com/problems/statistics-from-a-large-sample/)
+  - Question ID: 1183
+  - Arquivo: `problems/medium/1093_statistics-from-a-large-sample.py`
+  - Resolvido em: 19:02 - 02/12/26
 
 - [#1238 Alphabet Board Path](https://leetcode.com/problems/alphabet-board-path/)
   - Question ID: 1238
