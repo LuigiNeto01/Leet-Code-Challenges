@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 885
+Total de questoes resolvidas: 886
 
 ### Easy
 
@@ -1171,6 +1171,11 @@ Total de questoes resolvidas: 885
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#1358 Find Positive Integer Solution for a Given Equation](https://leetcode.com/problems/find-positive-integer-solution-for-a-given-equation/)
+  - Question ID: 1358
+  - Arquivo: `problems/medium/1237_find-positive-integer-solution-for-a-given-equation.py`
+  - Resolvido em: 08:03 - 02/12/26
 
 - [#810 Valid Tic-Tac-Toe State](https://leetcode.com/problems/valid-tic-tac-toe-state/)
   - Question ID: 810
