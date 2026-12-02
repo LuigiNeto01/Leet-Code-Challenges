@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 890
+Total de questoes resolvidas: 891
 
 ### Easy
 
@@ -1171,6 +1171,11 @@ Total de questoes resolvidas: 890
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#1273 Compare Strings by Frequency of the Smallest Character](https://leetcode.com/problems/compare-strings-by-frequency-of-the-smallest-character/)
+  - Question ID: 1273
+  - Arquivo: `problems/medium/1170_compare-strings-by-frequency-of-the-smallest-character.py`
+  - Resolvido em: 23:01 - 02/12/26
 
 - [#1183 Statistics from a Large Sample](https://leetcode.com/problems/statistics-from-a-large-sample/)
   - Question ID: 1183
