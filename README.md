@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 894
+Total de questoes resolvidas: 895
 
 ### Easy
 
@@ -1176,6 +1176,11 @@ Total de questoes resolvidas: 894
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#1095 Two City Scheduling](https://leetcode.com/problems/two-city-scheduling/)
+  - Question ID: 1095
+  - Arquivo: `problems/medium/1029_two-city-scheduling.py`
+  - Resolvido em: 18:04 - 03/12/26
 
 - [#1422 Divide Array in Sets of K Consecutive Numbers](https://leetcode.com/problems/divide-array-in-sets-of-k-consecutive-numbers/)
   - Question ID: 1422
