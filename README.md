@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 892
+Total de questoes resolvidas: 893
 
 ### Easy
 
@@ -1176,6 +1176,11 @@ Total de questoes resolvidas: 892
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#1422 Divide Array in Sets of K Consecutive Numbers](https://leetcode.com/problems/divide-array-in-sets-of-k-consecutive-numbers/)
+  - Question ID: 1422
+  - Arquivo: `problems/medium/1296_divide-array-in-sets-of-k-consecutive-numbers.py`
+  - Resolvido em: 11:30 - 03/12/26
 
 - [#1273 Compare Strings by Frequency of the Smallest Character](https://leetcode.com/problems/compare-strings-by-frequency-of-the-smallest-character/)
   - Question ID: 1273
