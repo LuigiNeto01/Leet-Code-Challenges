@@ -61,9 +61,14 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 891
+Total de questoes resolvidas: 892
 
 ### Easy
+
+- [#1386 Shift 2D Grid](https://leetcode.com/problems/shift-2d-grid/)
+  - Question ID: 1386
+  - Arquivo: `problems/easy/1260_shift-2d-grid.py`
+  - Resolvido em: 06:01 - 03/12/26
 
 - [#1306 Minimum Absolute Difference](https://leetcode.com/problems/minimum-absolute-difference/)
   - Question ID: 1306
