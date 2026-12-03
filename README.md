@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 893
+Total de questoes resolvidas: 894
 
 ### Easy
 
@@ -3663,6 +3663,11 @@ Total de questoes resolvidas: 893
   - Resolvido em: 18:03 - 05/03/26
 
 ### Hard
+
+- [#1424 Maximum Candies You Can Get from Boxes](https://leetcode.com/problems/maximum-candies-you-can-get-from-boxes/)
+  - Question ID: 1424
+  - Arquivo: `problems/hard/1298_maximum-candies-you-can-get-from-boxes.py`
+  - Resolvido em: 15:32 - 03/12/26
 
 - [#1372 Check If It Is a Good Array](https://leetcode.com/problems/check-if-it-is-a-good-array/)
   - Question ID: 1372
