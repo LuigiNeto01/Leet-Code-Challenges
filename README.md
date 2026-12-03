@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 895
+Total de questoes resolvidas: 896
 
 ### Easy
 
@@ -1176,6 +1176,11 @@ Total de questoes resolvidas: 895
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#1229 Shortest Path with Alternating Colors](https://leetcode.com/problems/shortest-path-with-alternating-colors/)
+  - Question ID: 1229
+  - Arquivo: `problems/medium/1129_shortest-path-with-alternating-colors.py`
+  - Resolvido em: 22:02 - 03/12/26
 
 - [#1095 Two City Scheduling](https://leetcode.com/problems/two-city-scheduling/)
   - Question ID: 1095
