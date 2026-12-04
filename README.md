@@ -61,9 +61,14 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 898
+Total de questoes resolvidas: 899
 
 ### Easy
+
+- [#1236 N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/)
+  - Question ID: 1236
+  - Arquivo: `problems/easy/1137_n-th-tribonacci-number.py`
+  - Resolvido em: 08:06 - 04/12/26
 
 - [#1406 Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/)
   - Question ID: 1406
