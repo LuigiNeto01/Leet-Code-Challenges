@@ -61,9 +61,14 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 897
+Total de questoes resolvidas: 898
 
 ### Easy
+
+- [#1406 Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/)
+  - Question ID: 1406
+  - Arquivo: `problems/easy/1281_subtract-the-product-and-sum-of-digits-of-an-integer.py`
+  - Resolvido em: 04:00 - 04/12/26
 
 - [#1386 Shift 2D Grid](https://leetcode.com/problems/shift-2d-grid/)
   - Question ID: 1386
