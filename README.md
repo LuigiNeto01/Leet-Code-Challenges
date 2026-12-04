@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 902
+Total de questoes resolvidas: 903
 
 ### Easy
 
@@ -3698,6 +3698,11 @@ Total de questoes resolvidas: 902
   - Resolvido em: 18:03 - 05/03/26
 
 ### Hard
+
+- [#1352 Maximum Profit in Job Scheduling](https://leetcode.com/problems/maximum-profit-in-job-scheduling/)
+  - Question ID: 1352
+  - Arquivo: `problems/hard/1235_maximum-profit-in-job-scheduling.py`
+  - Resolvido em: 22:00 - 04/12/26
 
 - [#1133 Last Substring in Lexicographical Order](https://leetcode.com/problems/last-substring-in-lexicographical-order/)
   - Question ID: 1133
