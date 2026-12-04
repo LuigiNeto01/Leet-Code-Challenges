@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 899
+Total de questoes resolvidas: 900
 
 ### Easy
 
@@ -1186,6 +1186,11 @@ Total de questoes resolvidas: 899
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#936 RLE Iterator](https://leetcode.com/problems/rle-iterator/)
+  - Question ID: 936
+  - Arquivo: `problems/medium/900_rle-iterator.py`
+  - Resolvido em: 12:30 - 04/12/26
 
 - [#1229 Shortest Path with Alternating Colors](https://leetcode.com/problems/shortest-path-with-alternating-colors/)
   - Question ID: 1229
