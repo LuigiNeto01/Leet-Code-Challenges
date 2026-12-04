@@ -61,9 +61,14 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 900
+Total de questoes resolvidas: 901
 
 ### Easy
+
+- [#1378 Cells with Odd Values in a Matrix](https://leetcode.com/problems/cells-with-odd-values-in-a-matrix/)
+  - Question ID: 1378
+  - Arquivo: `problems/easy/1252_cells-with-odd-values-in-a-matrix.py`
+  - Resolvido em: 16:00 - 04/12/26
 
 - [#1236 N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/)
   - Question ID: 1236
