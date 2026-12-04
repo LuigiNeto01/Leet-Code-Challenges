@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 896
+Total de questoes resolvidas: 897
 
 ### Easy
 
@@ -3673,6 +3673,11 @@ Total de questoes resolvidas: 896
   - Resolvido em: 18:03 - 05/03/26
 
 ### Hard
+
+- [#1133 Last Substring in Lexicographical Order](https://leetcode.com/problems/last-substring-in-lexicographical-order/)
+  - Question ID: 1133
+  - Arquivo: `problems/hard/1163_last-substring-in-lexicographical-order.py`
+  - Resolvido em: 00:05 - 04/12/26
 
 - [#1424 Maximum Candies You Can Get from Boxes](https://leetcode.com/problems/maximum-candies-you-can-get-from-boxes/)
   - Question ID: 1424
