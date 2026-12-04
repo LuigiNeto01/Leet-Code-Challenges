@@ -61,9 +61,14 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 901
+Total de questoes resolvidas: 902
 
 ### Easy
+
+- [#1349 Check If It Is a Straight Line](https://leetcode.com/problems/check-if-it-is-a-straight-line/)
+  - Question ID: 1349
+  - Arquivo: `problems/easy/1232_check-if-it-is-a-straight-line.py`
+  - Resolvido em: 20:30 - 04/12/26
 
 - [#1378 Cells with Odd Values in a Matrix](https://leetcode.com/problems/cells-with-odd-values-in-a-matrix/)
   - Question ID: 1378
