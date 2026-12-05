@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 905
+Total de questoes resolvidas: 906
 
 ### Easy
 
@@ -1196,6 +1196,11 @@ Total de questoes resolvidas: 905
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#1402 Count Square Submatrices with All Ones](https://leetcode.com/problems/count-square-submatrices-with-all-ones/)
+  - Question ID: 1402
+  - Arquivo: `problems/medium/1277_count-square-submatrices-with-all-ones.py`
+  - Resolvido em: 10:04 - 05/12/26
 
 - [#936 RLE Iterator](https://leetcode.com/problems/rle-iterator/)
   - Question ID: 936
