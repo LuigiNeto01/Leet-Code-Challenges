@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 903
+Total de questoes resolvidas: 904
 
 ### Easy
 
@@ -3698,6 +3698,11 @@ Total de questoes resolvidas: 903
   - Resolvido em: 18:03 - 05/03/26
 
 ### Hard
+
+- [#732 My Calendar III](https://leetcode.com/problems/my-calendar-iii/)
+  - Question ID: 732
+  - Arquivo: `problems/hard/732_my-calendar-iii.py`
+  - Resolvido em: 00:01 - 05/12/26
 
 - [#1352 Maximum Profit in Job Scheduling](https://leetcode.com/problems/maximum-profit-in-job-scheduling/)
   - Question ID: 1352
