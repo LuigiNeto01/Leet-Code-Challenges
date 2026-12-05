@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 906
+Total de questoes resolvidas: 907
 
 ### Easy
 
@@ -1196,6 +1196,11 @@ Total de questoes resolvidas: 906
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#1423 Maximum Number of Occurrences of a Substring](https://leetcode.com/problems/maximum-number-of-occurrences-of-a-substring/)
+  - Question ID: 1423
+  - Arquivo: `problems/medium/1297_maximum-number-of-occurrences-of-a-substring.py`
+  - Resolvido em: 14:01 - 05/12/26
 
 - [#1402 Count Square Submatrices with All Ones](https://leetcode.com/problems/count-square-submatrices-with-all-ones/)
   - Question ID: 1402
