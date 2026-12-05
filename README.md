@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 908
+Total de questoes resolvidas: 909
 
 ### Easy
 
@@ -1196,6 +1196,11 @@ Total de questoes resolvidas: 908
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#1117 As Far from Land as Possible](https://leetcode.com/problems/as-far-from-land-as-possible/)
+  - Question ID: 1117
+  - Arquivo: `problems/medium/1162_as-far-from-land-as-possible.py`
+  - Resolvido em: 22:36 - 05/12/26
 
 - [#1388 Greatest Sum Divisible by Three](https://leetcode.com/problems/greatest-sum-divisible-by-three/)
   - Question ID: 1388
