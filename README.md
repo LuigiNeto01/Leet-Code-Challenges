@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 913
+Total de questoes resolvidas: 914
 
 ### Easy
 
@@ -1196,6 +1196,11 @@ Total de questoes resolvidas: 913
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#994 Prison Cells After N Days](https://leetcode.com/problems/prison-cells-after-n-days/)
+  - Question ID: 994
+  - Arquivo: `problems/medium/957_prison-cells-after-n-days.py`
+  - Resolvido em: 21:02 - 06/12/26
 
 - [#1117 As Far from Land as Possible](https://leetcode.com/problems/as-far-from-land-as-possible/)
   - Question ID: 1117
