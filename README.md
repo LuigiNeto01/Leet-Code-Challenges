@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 910
+Total de questoes resolvidas: 911
 
 ### Easy
 
@@ -3718,6 +3718,11 @@ Total de questoes resolvidas: 910
   - Resolvido em: 18:03 - 05/03/26
 
 ### Hard
+
+- [#1344 Maximum Equal Frequency](https://leetcode.com/problems/maximum-equal-frequency/)
+  - Question ID: 1344
+  - Arquivo: `problems/hard/1224_maximum-equal-frequency.py`
+  - Resolvido em: 12:02 - 06/12/26
 
 - [#1414 Shortest Path in a Grid with Obstacles Elimination](https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination/)
   - Question ID: 1414
