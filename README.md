@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 911
+Total de questoes resolvidas: 912
 
 ### Easy
 
@@ -3718,6 +3718,11 @@ Total de questoes resolvidas: 911
   - Resolvido em: 18:03 - 05/03/26
 
 ### Hard
+
+- [#993 Tallest Billboard](https://leetcode.com/problems/tallest-billboard/)
+  - Question ID: 993
+  - Arquivo: `problems/hard/956_tallest-billboard.py`
+  - Resolvido em: 15:06 - 06/12/26
 
 - [#1344 Maximum Equal Frequency](https://leetcode.com/problems/maximum-equal-frequency/)
   - Question ID: 1344
