@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 912
+Total de questoes resolvidas: 913
 
 ### Easy
 
@@ -3718,6 +3718,11 @@ Total de questoes resolvidas: 912
   - Resolvido em: 18:03 - 05/03/26
 
 ### Hard
+
+- [#1057 Numbers With Repeated Digits](https://leetcode.com/problems/numbers-with-repeated-digits/)
+  - Question ID: 1057
+  - Arquivo: `problems/hard/1012_numbers-with-repeated-digits.py`
+  - Resolvido em: 19:01 - 06/12/26
 
 - [#993 Tallest Billboard](https://leetcode.com/problems/tallest-billboard/)
   - Question ID: 993
