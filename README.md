@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 916
+Total de questoes resolvidas: 917
 
 ### Easy
 
@@ -1196,6 +1196,11 @@ Total de questoes resolvidas: 916
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#1219 Longest Well-Performing Interval](https://leetcode.com/problems/longest-well-performing-interval/)
+  - Question ID: 1219
+  - Arquivo: `problems/medium/1124_longest-well-performing-interval.py`
+  - Resolvido em: 14:20 - 07/12/26
 
 - [#952 Word Subsets](https://leetcode.com/problems/word-subsets/)
   - Question ID: 952
