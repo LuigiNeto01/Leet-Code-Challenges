@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 914
+Total de questoes resolvidas: 915
 
 ### Easy
 
@@ -3723,6 +3723,11 @@ Total de questoes resolvidas: 914
   - Resolvido em: 18:03 - 05/03/26
 
 ### Hard
+
+- [#1389 Minimum Moves to Move a Box to Their Target Location](https://leetcode.com/problems/minimum-moves-to-move-a-box-to-their-target-location/)
+  - Question ID: 1389
+  - Arquivo: `problems/hard/1263_minimum-moves-to-move-a-box-to-their-target-location.py`
+  - Resolvido em: 06:15 - 07/12/26
 
 - [#1057 Numbers With Repeated Digits](https://leetcode.com/problems/numbers-with-repeated-digits/)
   - Question ID: 1057
