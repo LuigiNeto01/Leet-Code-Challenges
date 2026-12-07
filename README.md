@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 915
+Total de questoes resolvidas: 916
 
 ### Easy
 
@@ -1196,6 +1196,11 @@ Total de questoes resolvidas: 915
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#952 Word Subsets](https://leetcode.com/problems/word-subsets/)
+  - Question ID: 952
+  - Arquivo: `problems/medium/916_word-subsets.py`
+  - Resolvido em: 10:00 - 07/12/26
 
 - [#994 Prison Cells After N Days](https://leetcode.com/problems/prison-cells-after-n-days/)
   - Question ID: 994
