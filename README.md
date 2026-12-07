@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 918
+Total de questoes resolvidas: 919
 
 ### Easy
 
@@ -1196,6 +1196,11 @@ Total de questoes resolvidas: 918
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#1320 Remove All Adjacent Duplicates in String II](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii/)
+  - Question ID: 1320
+  - Arquivo: `problems/medium/1209_remove-all-adjacent-duplicates-in-string-ii.py`
+  - Resolvido em: 22:31 - 07/12/26
 
 - [#1330 Longest Arithmetic Subsequence of Given Difference](https://leetcode.com/problems/longest-arithmetic-subsequence-of-given-difference/)
   - Question ID: 1330
