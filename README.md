@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 917
+Total de questoes resolvidas: 918
 
 ### Easy
 
@@ -1196,6 +1196,11 @@ Total de questoes resolvidas: 917
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#1330 Longest Arithmetic Subsequence of Given Difference](https://leetcode.com/problems/longest-arithmetic-subsequence-of-given-difference/)
+  - Question ID: 1330
+  - Arquivo: `problems/medium/1218_longest-arithmetic-subsequence-of-given-difference.py`
+  - Resolvido em: 17:08 - 07/12/26
 
 - [#1219 Longest Well-Performing Interval](https://leetcode.com/problems/longest-well-performing-interval/)
   - Question ID: 1219
