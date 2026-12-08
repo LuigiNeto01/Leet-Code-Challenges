@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 919
+Total de questoes resolvidas: 920
 
 ### Easy
 
@@ -3743,6 +3743,11 @@ Total de questoes resolvidas: 919
   - Resolvido em: 18:03 - 05/03/26
 
 ### Hard
+
+- [#1381 Maximum Score Words Formed by Letters](https://leetcode.com/problems/maximum-score-words-formed-by-letters/)
+  - Question ID: 1381
+  - Arquivo: `problems/hard/1255_maximum-score-words-formed-by-letters.py`
+  - Resolvido em: 09:10 - 08/12/26
 
 - [#1389 Minimum Moves to Move a Box to Their Target Location](https://leetcode.com/problems/minimum-moves-to-move-a-box-to-their-target-location/)
   - Question ID: 1389
