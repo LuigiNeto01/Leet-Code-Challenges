@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 921
+Total de questoes resolvidas: 922
 
 ### Easy
 
@@ -1201,6 +1201,11 @@ Total de questoes resolvidas: 921
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#1380 Number of Closed Islands](https://leetcode.com/problems/number-of-closed-islands/)
+  - Question ID: 1380
+  - Arquivo: `problems/medium/1254_number-of-closed-islands.py`
+  - Resolvido em: 14:13 - 08/12/26
 
 - [#1320 Remove All Adjacent Duplicates in String II](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii/)
   - Question ID: 1320
