@@ -61,9 +61,14 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 920
+Total de questoes resolvidas: 921
 
 ### Easy
+
+- [#1421 Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/)
+  - Question ID: 1421
+  - Arquivo: `problems/easy/1295_find-numbers-with-even-number-of-digits.py`
+  - Resolvido em: 12:00 - 08/12/26
 
 - [#1349 Check If It Is a Straight Line](https://leetcode.com/problems/check-if-it-is-a-straight-line/)
   - Question ID: 1349
