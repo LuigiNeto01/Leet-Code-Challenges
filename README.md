@@ -61,7 +61,7 @@ Praticar algoritmos e estruturas de dados para entrevistas técnicas e aprimoram
 
 ## LeetCode Progress
 
-Total de questoes resolvidas: 922
+Total de questoes resolvidas: 923
 
 ### Easy
 
@@ -1201,6 +1201,11 @@ Total de questoes resolvidas: 922
   - Resolvido em: 20:33 - 06/03/26
 
 ### Medium
+
+- [#1171 Shortest Path in Binary Matrix](https://leetcode.com/problems/shortest-path-in-binary-matrix/)
+  - Question ID: 1171
+  - Arquivo: `problems/medium/1091_shortest-path-in-binary-matrix.py`
+  - Resolvido em: 17:01 - 08/12/26
 
 - [#1380 Number of Closed Islands](https://leetcode.com/problems/number-of-closed-islands/)
   - Question ID: 1380
